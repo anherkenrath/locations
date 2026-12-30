@@ -1,4 +1,4 @@
 # locations
-Bettetal,Home
+Nettetal,Home
 Grossarl,Ski
 Medemblik,Segeln
